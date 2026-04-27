@@ -1,0 +1,31 @@
+<template>
+<div>
+<!-- Child to parent communication component -->
+<lightning-formatted-text 
+    value={fullName}
+    
+></lightning-formatted-text>
+</div>
+<div>
+<lightning-input 
+type="text"
+data-name="firstName"
+label="First Name"
+
+    onchange={handleInputChange}
+></lightning-input>
+<lightning-input 
+type="text"
+label="Last  Name"
+data-name="lastName"
+    onchange={handleInputChange}
+></lightning-input>
+</div>
+<div>
+<lightning-button 
+    variant="base"
+    label="Button Label" 
+    onclick={handleClick} 
+></lightning-button>
+</div>
+</template>
